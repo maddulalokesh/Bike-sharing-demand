@@ -1,0 +1,2 @@
+Created from the uploaded Project_A.pdf: “Bike-Sharing Demand: Hourly Forecasting” (8 pages).
+The PDF contains notebook code and outputs but does not include the original hour.csv dataset.
